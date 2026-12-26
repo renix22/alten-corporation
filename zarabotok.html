@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Способы заработка | Alten Corporation</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 35px;
+            background: #0d0915;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .main-menu {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 35px;
+            flex-wrap: wrap;
+        }
+
+        .menu-item {
+            padding: 13px 25px;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: rgba(147, 51, 234, 0.12);
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .menu-item:hover {
+            background: rgba(147, 51, 234, 0.3);
+            color: #d8b4fe;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header-icon {
+            font-size: 80px;
+            display: inline-block;
+            animation: moneyFloat 2.5s ease-in-out infinite;
+            filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.5));
+        }
+
+        @keyframes moneyFloat {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .header h1 {
+            font-size: 32px;
+            letter-spacing: 3px;
+            color: #d8b4fe;
+            text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+
+        .header p {
+            color: #a99bbd;
+            font-size: 14px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #c084fc;
+            margin-bottom: 20px;
+            border-left: 4px solid #a855f7;
+            padding-left: 13px;
+        }
+
+        .earning-card {
+            background: linear-gradient(145deg, #1d1429, #130e1c);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 22px;
+            transition: 0.3s;
+        }
+
+        .earning-card:hover {
+            transform: translateY(-5px);
+            border-color: #c084fc;
+            box-shadow: 0 0 22px rgba(147, 51, 234, 0.2);
+        }
+
+        .earning-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .earning-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .earning-icon {
+            font-size: 35px;
+        }
+
+        .earning-price {
+            display: inline-block;
+            color: #d8b4fe;
+            font-size: 22px;
+            font-weight: 900;
+            background: rgba(147, 51, 234, 0.16);
+            border: 1px solid rgba(192, 132, 252, 0.3);
+            padding: 10px 17px;
+            border-radius: 9px;
+            margin-bottom: 18px;
+        }
+
+        .earning-card p {
+            color: #c4b5d5;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 8px 0;
+        }
+
+        .conditions {
+            margin-top: 18px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        .conditions-title {
+            color: #c084fc;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .condition-item {
+            color: #c4b5d5;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 7px;
+        }
+
+        .condition-item span {
+            color: #c084fc;
+            margin-right: 8px;
+        }
+
+        .warning {
+            background: linear-gradient(145deg, #291b35, #171020);
+            border: 1px solid rgba(192, 132, 252, 0.4);
+            border-radius: 13px;
+            padding: 23px;
+            margin-top: 28px;
+        }
+
+        .warning h3 {
+            color: #d8b4fe;
+            margin-top: 0;
+            font-size: 17px;
+        }
+
+        .warning p {
+            color: #c4b5d5;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .bottom-text {
+            text-align: center;
+            color: #776b87;
+            font-size: 12px;
+            margin-top: 45px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 18px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .earning-card {
+                padding: 20px;
+            }
+
+            .menu-item {
+                padding: 12px 16px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav class="main-menu">
+            <a href="index.html" class="menu-item">ГЛАВНАЯ</a>
+            <a href="rukovodstvo.html" class="menu-item">РУКОВОДСТВО</a>
+            <a href="charity.html" class="menu-item">БЛАГОТВОРИТЕЛЬНОСТЬ</a>
+            <a href="promotion.html" class="menu-item">ПОВЫШЕНИЕ</a>
+        </nav>
+
+        <header class="header">
+
+            <div class="header-icon">💸</div>
+
+            <h1>СПОСОБЫ ЗАРАБОТКА</h1>
+
+            <p>ALTEN CORPORATION — ТВОЙ ВКЛАД В РАЗВИТИЕ СЕМЬИ</p>
+
+        </header>
+
+        <h2 class="section-title">ДОСТУПНЫЕ СПОСОБЫ ЗАРАБОТКА</h2>
+
+        <!-- СМЕНА ФАМИЛИИ -->
+
+        <div class="earning-card">
+
+            <div class="earning-header">
+                <div class="earning-title">👑 Смена фамилии на Alten</div>
+                <div class="earning-icon">💎</div>
+            </div>
+
+            <div class="earning-price">50.000$</div>
+
+            <div class="conditions">
+                <div class="conditions-title">УСЛОВИЯ ПОЛУЧЕНИЯ ВЫПЛАТЫ</div>
+
+                <div class="condition-item">
+                    <span>✦</span> Сменить фамилию на Alten.
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> Проносить фамилию Alten минимум 7 дней.
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> Дать обещание о том, что вы будете носить данную фамилию длительное время.
+                </div>
+
+            </div>
+
+            <div class="warning">
+                <h3>⚠️ ВАЖНО</h3>
+                <p>
+                    Нельзя менять фамилию на Alten только ради получения
+                    выплаты с последующим возвращением прежней фамилии.
+                    Перед получением вознаграждения необходимо подтвердить
+                    намерение носить фамилию Alten на постоянной основе.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- ПРИЕМ ИГРОКОВ -->
+
+        <div class="earning-card">
+
+            <div class="earning-header">
+                <div class="earning-title">🤝 Принятие людей в семью</div>
+                <div class="earning-icon">💰</div>
+            </div>
+
+            <p>
+                Привлекайте новых участников в Alten Corporation
+                и получайте денежное вознаграждение за каждого принятого игрока.
+            </p>
+
+            <div class="conditions">
+
+                <div class="conditions-title">РАЗМЕР ВОЗНАГРАЖДЕНИЯ</div>
+
+                <div class="condition-item">
+                    <span>✦</span> 1 игрок — <b style="color:#d8b4fe;">10.000$</b>
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> 3 игрока — <b style="color:#d8b4fe;">35.000$</b>
+                </div>
+
+            </div>
+
+            <div class="warning">
+
+                <h3>⚠️ ТРЕБОВАНИЯ К НОВЫМ УЧАСТНИКАМ</h3>
+
+                <p>
+                    • Принимать игроков исключительно с никнеймами RP-формата.<br>
+                    • Минимальный уровень игрока — 5 LVL.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ПОДАЧА ЗАЯВКИ -->
+
+        <div class="earning-card">
+
+            <div class="earning-header">
+                <div class="earning-title">📋 Форма подачи заявки на выплату</div>
+                <div class="earning-icon">📨</div>
+            </div>
+
+            <p>
+                Для получения вознаграждения необходимо обратиться
+                к руководству корпорации и предоставить подтверждение
+                выполненного задания.
+            </p>
+
+            <div class="conditions">
+
+                <div class="conditions-title">ОБЩИЕ ПРАВИЛА</div>
+
+                <div class="condition-item">
+                    <span>✦</span> Указать свой игровой никнейм.
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> Указать выполненное задание.
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> Указать размер запрашиваемой выплаты.
+                </div>
+
+                <div class="condition-item">
+                    <span>✦</span> Приложить доказательства выполнения условий.
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="bottom-text">
+            ALTEN CORPORATION © 2026
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,309 @@
+\<!DOCTYPE html>
+
+\<html lang="ru">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Благотворительность | Alten Corporation\</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 35px;
+        background: #0d0915;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .main-menu {
+        display: flex;
+        justify-content: center;
+        gap: 18px;
+        margin-bottom: 35px;
+    }
+
+    .menu-item {
+        padding: 13px 30px;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        background: rgba(147, 51, 234, 0.12);
+        border: 1px solid rgba(168, 85, 247, 0.35);
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .menu-item:hover {
+        background: rgba(147, 51, 234, 0.3);
+        color: #d8b4fe;
+        box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+        transform: translateY(-3px);
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .money-image {
+        font-size: 85px;
+        margin-bottom: 10px;
+        filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.4));
+    }
+
+    .header h1 {
+        font-size: 32px;
+        letter-spacing: 3px;
+        color: #d8b4fe;
+        text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+    }
+
+    .header p {
+        color: #a99bbd;
+        font-size: 14px;
+    }
+
+    .total-card {
+        background: linear-gradient(135deg, #29183d, #151020);
+        border: 1px solid rgba(192, 132, 252, 0.45);
+        border-radius: 18px;
+        padding: 35px;
+        text-align: center;
+        margin-bottom: 35px;
+        box-shadow: 0 0 30px rgba(147, 51, 234, 0.12);
+    }
+
+    .total-title {
+        color: #c4b5fd;
+        font-size: 14px;
+        letter-spacing: 2px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .total-amount {
+        font-size: 38px;
+        font-weight: 900;
+        color: #ffffff;
+        text-shadow: 0 0 20px rgba(192, 132, 252, 0.5);
+    }
+
+    .total-description {
+        color: #a99bbd;
+        font-size: 12px;
+        margin-top: 12px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        color: #c084fc;
+        margin-bottom: 20px;
+        border-left: 4px solid #a855f7;
+        padding-left: 13px;
+    }
+
+    .donations {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 15px;
+    }
+
+    .donation-card {
+        background: linear-gradient(145deg, #1d1429, #130e1c);
+        border: 1px solid rgba(168, 85, 247, 0.25);
+        border-radius: 13px;
+        padding: 20px;
+        transition: 0.3s;
+    }
+
+    .donation-card:hover {
+        transform: translateY(-4px);
+        border-color: #c084fc;
+        box-shadow: 0 0 18px rgba(147, 51, 234, 0.2);
+    }
+
+    .donor-name {
+        font-size: 15px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #ffffff;
+    }
+
+    .donor-amount {
+        font-size: 18px;
+        font-weight: 800;
+        color: #c084fc;
+    }
+
+    .special-card {
+        background: linear-gradient(145deg, #24162f, #171020);
+        border: 1px solid rgba(192, 132, 252, 0.35);
+        border-radius: 13px;
+        padding: 22px;
+        margin-top: 25px;
+    }
+
+    .special-card h3 {
+        color: #d8b4fe;
+        font-size: 17px;
+        margin-top: 0;
+    }
+
+    .special-card p {
+        color: #c4b5d5;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .bottom-text {
+        text-align: center;
+        color: #776b87;
+        font-size: 12px;
+        margin-top: 45px;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 18px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+        }
+
+        .total-amount {
+            font-size: 29px;
+        }
+
+        .menu-item {
+            padding: 12px 17px;
+            font-size: 11px;
+        }
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="container">
+
+    <nav class="main-menu">
+        <a href="index.html" class="menu-item">ГЛАВНАЯ</a>
+        <a href="rukovodstvo.html" class="menu-item">РУКОВОДСТВО</a>
+    </nav>
+
+    <header class="header">
+
+        <div class="money-image">💵</div>
+
+        <h1>БЛАГОТВОРИТЕЛЬНОСТЬ</h1>
+
+        <p>ALTEN CORPORATION — ВМЕСТЕ МЫ ДЕЛАЕМ БОЛЬШЕ</p>
+
+    </header>
+
+    <div class="total-card">
+
+        <div class="total-title">
+            ОБЩАЯ СУММА БЛАГОТВОРИТЕЛЬНОСТИ
+        </div>
+
+        <div class="total-amount">
+            13.680.000$
+        </div>
+
+        <div class="total-description">
+            Общая сумма учтённых денежных пожертвований за всё время
+        </div>
+
+    </div>
+
+    <h2 class="section-title">
+        УЧАСТНИКИ И ИХ ВКЛАД
+    </h2>
+
+    <div class="donations">
+
+        <div class="donation-card">
+            <div class="donor-name">Kairo_Alten</div>
+            <div class="donor-amount">6.200.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Brain_Alten</div>
+            <div class="donor-amount">400.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Jordan_Alten</div>
+            <div class="donor-amount">740.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Retrazzix_Agonized</div>
+            <div class="donor-amount">30.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Alexander_Nikov</div>
+            <div class="donor-amount">640.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Emilia_Alten</div>
+            <div class="donor-amount">520.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Dasha_Nokiro</div>
+            <div class="donor-amount">200.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Jackson_Sutherland</div>
+            <div class="donor-amount">4.200.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Alexander_Alten</div>
+            <div class="donor-amount">250.000$</div>
+        </div>
+
+        <div class="donation-card">
+            <div class="donor-name">Leonardo_Alten</div>
+            <div class="donor-amount">500.000$</div>
+        </div>
+
+    </div>
+
+    <div class="special-card">
+
+        <h3>ОСОБЫЕ ПОЖЕРТВОВАНИЯ</h3>
+
+        <p>
+            <b>Emilia_Alten</b> — купон на зарплату 1.7 на 3 часа
+            (учтён в денежном эквиваленте 520.000$).
+        </p>
+
+        <p>
+            <b>Sasha_Vulgar</b> — автомобиль Fleetwood Bounder.
+        </p>
+
+    </div>
+
+    <div class="bottom-text">
+        ALTEN CORPORATION © 2026
+    </div>
+
+</div>
+```
+
+\</body> \</html>

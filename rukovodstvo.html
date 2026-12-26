@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Руководство | Alten Corporation</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 35px;
+            background: #0d0915;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .main-menu {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 35px;
+        }
+
+        .menu-item {
+            padding: 13px 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: rgba(147, 51, 234, 0.12);
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .menu-item:hover {
+            background: rgba(147, 51, 234, 0.3);
+            color: #d8b4fe;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            font-size: 34px;
+            letter-spacing: 3px;
+            color: #d8b4fe;
+            text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+
+        .page-header p {
+            color: #a99bbd;
+            font-size: 14px;
+        }
+
+        .section-title {
+            font-size: 21px;
+            color: #c084fc;
+            margin-bottom: 20px;
+            border-left: 4px solid #a855f7;
+            padding-left: 13px;
+        }
+
+        .leaders {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .leader-card {
+            background: linear-gradient(145deg, #1d1429, #130e1c);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .leader-card:hover {
+            transform: translateY(-5px);
+            border-color: #c084fc;
+            box-shadow: 0 0 22px rgba(147, 51, 234, 0.2);
+        }
+
+        .leader-rank {
+            color: #a855f7;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .leader-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .leader-description {
+            color: #a99bbd;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .bottom-text {
+            text-align: center;
+            color: #776b87;
+            font-size: 12px;
+            margin-top: 45px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 18px;
+            }
+
+            .page-header h1 {
+                font-size: 25px;
+            }
+
+            .menu-item {
+                padding: 12px 17px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav class="main-menu">
+            <a href="index.html" class="menu-item">ГЛАВНАЯ</a>
+            <a href="rukovodstvo.html" class="menu-item">РУКОВОДСТВО</a>
+        </nav>
+
+        <header class="page-header">
+            <h1>РУКОВОДСТВО ALTEN CORPORATION</h1>
+            <p>Лица, отвечающие за развитие и управление семьёй</p>
+        </header>
+
+        <h2 class="section-title">СОСТАВ РУКОВОДСТВА</h2>
+
+        <div class="leaders">
+
+            <div class="leader-card">
+                <div class="leader-rank">7 РАНГ • ОСНОВАТЕЛЬ</div>
+                <div class="leader-name">Никнейм основателя</div>
+                <div class="leader-description">
+                    Основатель Alten Corporation. Renix_Alten
+                </div>
+            </div>
+
+            <div class="leader-card">
+                <div class="leader-rank">6 РАНГ • КУРАТОР</div>
+                <div class="leader-name">Никнеймы старших кураторов</div>
+                <div class="leader-description">
+                    Kairo_Alten // Nika_Alten 
+                </div>
+            </div>
+
+            <div class="leader-card">
+                <div class="leader-rank">5 РАНГ • КУРАТОР</div>
+                <div class="leader-name">Никнеймы младших кураторов</div>
+                <div class="leader-description">
+                    Leonardo_Alten // Angel_Alten // Laimon_Alten
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom-text">
+            ALTEN CORPORATION © 2026
+        </div>
+
+    </div>
+
+</body>
+</html>
